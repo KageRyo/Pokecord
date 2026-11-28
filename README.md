@@ -105,7 +105,7 @@ src/
 
 ## Notes
 
-- `/pock` uses a Discord user option, so the real usage in the UI will be selecting a user rather than typing a raw username string.
+- When running `/pock`, select the target in the Discord user field.
 - `/pock` stays public in the channel, so both the sender and the target can see it in the server.
 - `/pock-history` currently shows the latest 10 records for the current server.
 - Pock history is not stored forever. The bot keeps the most recent `POCK_HISTORY_MAX_PER_GUILD` records per server and trims older ones automatically.
