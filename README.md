@@ -92,6 +92,12 @@ Production:
 npm start
 ```
 
+Test the local storage:
+
+```bash
+npm test
+```
+
 ## Project Structure
 
 ```text
